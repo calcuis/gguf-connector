@@ -72,7 +72,9 @@ class GGUFReader:
         35: "GGML_TYPE_TQ2_0",#        = 37  # except 1d tensors
         39: "GGML_TYPE_MXFP4",#        = 39  # newly added
         40: "GGML_TYPE_NVFP4",#        = 40  # newly added
-        41: "GGML_TYPE_Q1_0",#         = 41  # not confirmed yet
+        41: "GGML_TYPE_Q1_0",#         = 41  # newly added
+        42: "GGML_TYPE_Q2_0",#         = 42  # newly added
+        43: "GGML_TYPE_F8_E4M3",#      = 43  # not confirmed yet
     }
 
     def __init__(self, file_path):
