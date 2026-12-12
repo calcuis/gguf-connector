@@ -27,7 +27,7 @@ def convert_pt_to_safetensors(pth_path: str, output_path: str = None):
 
 pt_files = glob.glob("*.pt")
 if not pt_files:
-    print("No .pth files found in the current directory.")
+    print("No .pt files found in the current directory.")
 else:
     for idx, file in enumerate(pt_files):
         print(f"[{idx}] {file}")
